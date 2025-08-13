@@ -21,6 +21,11 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="laporkan-insiden" options={{ headerShown: false }} />
+        <Stack.Screen name="detail-pelanggaran" options={{ headerShown: false }} />
+        <Stack.Screen name="tambah-lokasi" options={{ headerShown: false }} />
+        <Stack.Screen name="detail-lokasi" options={{ headerShown: false }} />
+        <Stack.Screen name="razia-detail" options={{ headerShown: false }} />
         <Stack.Screen name="+not-found" />
       </Stack>
       <StatusBar style="auto" />
